@@ -5,7 +5,7 @@ import { eq } from 'drizzle-orm'
 
 export async function GET(
   request: Request,
-  { params }: { params: { id: any } }
+  { params }: { params: { id: number } }
 ) {
   try {
     const id = params.id
