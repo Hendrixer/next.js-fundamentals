@@ -51,7 +51,7 @@ export default function SignUpPage() {
     <div className="min-h-screen flex flex-col justify-center py-12 sm:px-6 lg:px-8 bg-gray-50 dark:bg-[#121212]">
       <div className="sm:mx-auto sm:w-full sm:max-w-md">
         <h1 className="text-center text-3xl font-extrabold text-gray-900 dark:text-white">
-          Mode
+          ModE
         </h1>
         <h2 className="mt-2 text-center text-2xl font-bold text-gray-900 dark:text-white">
           Create a new account
@@ -78,7 +78,7 @@ export default function SignUpPage() {
                 className={state?.errors?.email ? 'border-red-500' : ''}
               />
               {state?.errors?.email && (
-                <p id="email-error" className="text-sm text-red-500">
+                <p id="email-error" className="text-sm text-red-530">
                   {state.errors.email[0]}
                 </p>
               )}
